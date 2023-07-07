@@ -15,3 +15,4 @@ Rook utilizes 1secmail's [api](https://www.1secmail.com/api/) to handle your inb
 | get-emails   | null                       | Returns a JSON array of every email currently active in the mounted inbox.         | get-emails              |
 | read         | id <int>                   | Returns an array with the content of an email.                                     | read 2179694            |
 | unmount      | null                       | Disposes of the mounted email.                                                     | unmount                 |
+| list         |                            | Lists every command available.                                                     | list                 |
