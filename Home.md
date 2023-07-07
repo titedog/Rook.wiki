@@ -1,0 +1,1 @@
+Welcome to the Rook wiki! Here you can find out how to use Rook, and how to develop for it.
