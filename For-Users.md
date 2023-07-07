@@ -8,7 +8,7 @@ Rook utilizes 1secmail's [api](https://www.1secmail.com/api/) to handle your inb
 # Commands
 | Command Name | Arguments                  | Description                                                                        | Example                 |
 |--------------|----------------------------|------------------------------------------------------------------------------------|-------------------------|
-| exit         | exitCode <int, default: 0> | Exits the program.                                                                 | exit 1                  |
+| exit         | exitCode                   | Exits the program.                                                                 | exit 1                  |
 | clr          | null                       | Clears everything in the console.                                                  | clr                     |
 | get-domains  | null                       | Returns an array of every active 1secmail domain you can use for an email address. | get-domains             |
 | mount        | email <string>             | Mounts an email address to be used in web requests to fetch emails.                | mount demo@1secmail.com |
